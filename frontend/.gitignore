@@ -1,0 +1,8 @@
+# Project documentation artifacts (auto-generated, not tracked)
+project_docs/
+internal_docs/
+node_modules/
+dist/
+build/
+*.log
+*.pyc  

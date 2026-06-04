@@ -1,0 +1,41 @@
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+email-validator==2.2.0
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+aiosqlite==0.20.0
+alembic==1.14.1
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# AI — OpenAI Agents SDK + Anthropic Claude
+# NOTE: bumped from 0.0.7 -> 0.0.19. The code imports AgentOutputSchemaBase
+# (added after 0.0.7) and needs openai>=2; the old 0.0.7 + openai==1.58.1 pins
+# were mutually incompatible and broke both install and startup. 0.0.19 is the
+# latest 0.0.x and resolves openai 2.x. openai left unpinned so the agents SDK
+# selects a compatible release.
+openai-agents==0.0.19
+openai>=2,<3
+anthropic>=0.89.0
+
+# Azure (storage + optional Azure OpenAI provider)
+azure-storage-blob==12.24.0
+azure-identity==1.19.0
+azure-servicebus==7.13.0
+
+# AI / Tokenization
+tiktoken==0.8.0
+
+# Utilities
+pydantic==2.10.4
+pydantic-settings==2.7.1
+httpx==0.28.1
+python-dotenv==1.0.1
+aiofiles==24.1.0
